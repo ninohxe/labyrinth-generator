@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# erzeugte Grundrisse (Beispiele liegen in examples/)
+/labyrinth.svg
+/*.txt
