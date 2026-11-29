@@ -16,6 +16,24 @@ python labyrinth.py
 
 Danach liegt `labyrinth.svg` im Ordner. Du kannst die Datei in jedem Browser öffnen.
 
+## Startfenster (ohne Kommandozeile)
+
+**`start.pyw`** öffnet ein Fenster, in dem du alles per Maus einstellst:
+
+- **Windows:** Doppelklick auf `start.pyw`
+- **sonst:** `python start.pyw` (unter Windows geht auch `py start.pyw`)
+
+Links stellst du Größe, Gänge, Räume, Ein- und Ausgang und die Darstellung ein. Rechts siehst du sofort die Vorschau, die sich bei jeder Änderung aktualisiert.
+
+- **Neu erzeugen (F5):** neues Labyrinth mit neuem Seed. Mit „Seed festhalten“ bleibt der Seed gleich.
+- **SVG speichern (Strg+S):** schreibt `labyrinth.svg` in den Programmordner. Mit „Speichern unter …“ wählst du einen anderen Ort.
+- **Im Browser öffnen:** zeigt die gespeicherte Blaupause.
+- **Befehl:** die passende Kommandozeile zu deinen Einstellungen, zum Kopieren.
+
+Das Fenster nutzt Tkinter, das bei Python von python.org schon dabei ist. Unter Linux brauchst du eventuell noch `sudo apt install python3-tk`.
+
+Ohne Git: Auf der GitHub-Seite **Code → Download ZIP** wählen, entpacken und `start.pyw` doppelklicken.
+
 ## Beispiele
 
 ```bash
